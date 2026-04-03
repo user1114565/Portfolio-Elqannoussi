@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DARKFRAME // El Qannoussi Ayoub — BTS SIO SISR</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- SCANLINE OVERLAY -->
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-logo">
+      <span class="nav-logo-bracket">[</span>
+      <span class="nav-logo-text">DARKFRAME</span>
+      <span class="nav-logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active"><span class="nav-num">00.</span> Accueil</a></li>
+      <li><a href="cv.html" class="nav-link"><span class="nav-num">01.</span> CV</a></li>
+      <li><a href="ap.html" class="nav-link"><span class="nav-num">02.</span> AP</a></li>
+      <li><a href="stage.html" class="nav-link"><span class="nav-num">03.</span> Stage</a></li>
+      <li><a href="competences.html" class="nav-link"><span class="nav-num">04.</span> Compétences</a></li>
+      <li><a href="veille.html" class="nav-link"><span class="nav-num">05.</span> Veille</a></li>
+      <li><a href="contact.html" class="nav-link"><span class="nav-num">06.</span> Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag">> PORTFOLIO BTS SIO SISR — SESSION 2025</div>
+      <h1 class="hero-name">
+        <span class="hero-name-first">EL QANNOUSSI</span>
+        <span class="hero-name-last glitch" data-text="AYOUB">AYOUB</span>
+      </h1>
+      <div class="hero-subtitle">
+        <span class="typed-text" id="typedText"></span><span class="cursor">_</span>
+      </div>
+      <div class="hero-info-grid">
+        <div class="hero-info-item">
+          <span class="info-label">FORMATION</span>
+          <span class="info-value">BTS SIO — Option SISR</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="info-label">ÉTABLISSEMENT</span>
+          <span class="info-value">Lycée La Martinière Duchère</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="info-label">SPÉCIALITÉ</span>
+          <span class="info-value">Systèmes & Réseaux</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="info-label">STATUT</span>
+          <span class="info-value"><span class="status-dot"></span> 2ème Année — E4 2025</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="cv.html" class="btn-primary">Consulter mon CV</a>
+        <a href="competences.html" class="btn-secondary">Tableau E4</a>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <div class="terminal-header">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">darkframe@portfolio:~$</span>
+      </div>
+      <div class="terminal-body" id="terminalBody">
+        <p><span class="t-prompt">$ </span><span class="t-cmd">whoami</span></p>
+        <p class="t-out">El Qannoussi Ayoub — Étudiant BTS SIO SISR</p>
+        <p><span class="t-prompt">$ </span><span class="t-cmd">cat formation.txt</span></p>
+        <p class="t-out">Lycée La Martinière Duchère, Lyon</p>
+        <p class="t-out">BTS SIO option SISR — Bloc 1 — Session 2025</p>
+        <p><span class="t-prompt">$ </span><span class="t-cmd">ls missions/</span></p>
+        <p class="t-out"><span class="t-blue">stage/</span>  <span class="t-blue">ap_1an/</span>  <span class="t-blue">ap_2an/</span>  <span class="t-cyan">veille.md</span></p>
+        <p><span class="t-prompt">$ </span><span class="t-cmd">cat contact.json</span></p>
+        <p class="t-out">{</p>
+        <p class="t-out">  "email": <span class="t-green">"elqannoussiayoub.contact@gmail.com"</span>,</p>
+        <p class="t-out">  "tel": <span class="t-green">"07 68 69 66 67"</span></p>
+        <p class="t-out">}</p>
+        <p><span class="t-prompt">$ </span><span class="t-cursor-blink">▌</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTIONS OVERVIEW -->
+  <section class="overview section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// NAVIGATION DU PORTFOLIO</span>
+        <h2 class="section-title">Accès Rapide</h2>
+      </div>
+      <div class="cards-grid">
+
+        <a href="cv.html" class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <div class="card-num">01</div>
+          <h3 class="card-title">Mon CV</h3>
+          <p class="card-desc">Parcours scolaire, compétences techniques, expériences professionnelles et certifications.</p>
+          <span class="card-arrow">→</span>
+        </a>
+
+        <a href="ap.html" class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+          </div>
+          <div class="card-num">02</div>
+          <h3 class="card-title">Ateliers Professionnels</h3>
+          <p class="card-desc">Projets AP de 1ère et 2ème année : OCS Inventory, GLPI, Serveur HTTP, Samba et plus.</p>
+          <span class="card-arrow">→</span>
+        </a>
+
+        <a href="stage.html" class="card card-featured">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div class="card-num">03</div>
+          <h3 class="card-title">Stage — RGF Staffing</h3>
+          <p class="card-desc">Mission en entreprise chez RGF Staffing IT France : support, réseau, administration système.</p>
+          <span class="card-arrow">→</span>
+        </a>
+
+        <a href="competences.html" class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <div class="card-num">04</div>
+          <h3 class="card-title">Tableau Compétences E4</h3>
+          <p class="card-desc">Tableau de synthèse des compétences C1–C6 couvertes dans le cadre de l'épreuve E4.</p>
+          <span class="card-arrow">→</span>
+        </a>
+
+        <a href="veille.html" class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <div class="card-num">05</div>
+          <h3 class="card-title">Veille Technologique</h3>
+          <p class="card-desc">Actualités informatiques, tendances SISR, cybersécurité et nouvelles technologies réseau.</p>
+          <span class="card-arrow">→</span>
+        </a>
+
+        <a href="contact.html" class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div class="card-num">06</div>
+          <h3 class="card-title">Contact</h3>
+          <p class="card-desc">Me contacter par e-mail ou téléphone pour toute question relative à mon parcours.</p>
+          <span class="card-arrow">→</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETENCES PREVIEW -->
+  <section class="skills-preview section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// COMPÉTENCES TECHNIQUES</span>
+        <h2 class="section-title">Mon Profil Technique</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Administration Réseau</span>
+            <span>85%</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Linux / Windows Server</span>
+            <span>80%</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Virtualisation (VMware)</span>
+            <span>75%</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Support & GLPI / OCS</span>
+            <span>90%</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Sécurité / Firewall</span>
+            <span>70%</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Web / CMS</span>
+            <span>75%</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">[DARKFRAME]</span>
+        <p>Portfolio BTS SIO SISR — El Qannoussi Ayoub</p>
+        <p>Lycée La Martinière Duchère, Lyon — Session 2025</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:elqannoussiayoub.contact@gmail.com">elqannoussiayoub.contact@gmail.com</a>
+        <a href="tel:0768696667">07 68 69 66 67</a>
+      </div>
+      <div class="footer-copy">© 2025 El Qannoussi Ayoub — Tous droits réservés</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

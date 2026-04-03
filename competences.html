@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences E4 — DARKFRAME // El Qannoussi Ayoub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .comp-domain {
+      padding: 3rem 0 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+    .comp-domain-header {
+      display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem;
+    }
+    .comp-domain-num {
+      font-family: var(--font-head);
+      font-size: 3rem; font-weight: 900;
+      color: var(--text-muted); line-height: 1;
+      flex-shrink: 0;
+    }
+    .comp-domain-info {}
+    .comp-domain-code {
+      font-family: var(--font-mono); font-size: .65rem;
+      color: var(--accent3); letter-spacing: .15em; margin-bottom: .3rem;
+    }
+    .comp-domain-title {
+      font-family: var(--font-head); font-size: 1.2rem;
+      font-weight: 700; color: #fff;
+    }
+    .sub-comp-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2px;
+    }
+    .sub-comp-card {
+      padding: 1.5rem; background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: all .3s; position: relative;
+    }
+    .sub-comp-card.covered {
+      border-left: 3px solid var(--accent);
+    }
+    .sub-comp-card.covered::after {
+      content: '✓';
+      position: absolute; top: 1rem; right: 1rem;
+      width: 24px; height: 24px;
+      background: rgba(0,240,255,0.15);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .8rem; font-family: var(--font-mono);
+    }
+    .sub-comp-card:hover { background: var(--bg-card2); border-color: var(--border-hi); }
+    .sub-comp-code {
+      font-family: var(--font-mono); font-size: .65rem;
+      color: var(--accent); background: rgba(0,240,255,0.08);
+      border: 1px solid var(--border); padding: .2rem .5rem;
+      display: inline-block; margin-bottom: .8rem; letter-spacing: .1em;
+    }
+    .sub-comp-text {
+      font-size: .88rem; color: var(--text-dim); line-height: 1.6;
+      margin-bottom: .8rem;
+    }
+    .sub-comp-sources { display: flex; flex-wrap: wrap; gap: .3rem; }
+    .source-badge {
+      font-family: var(--font-mono); font-size: .6rem;
+      padding: .15rem .5rem;
+      background: rgba(123,47,255,0.1); border: 1px solid rgba(123,47,255,0.3);
+      color: #a87fff;
+    }
+    .synth-table-wrap { margin-top: 3rem; overflow-x: auto; }
+    .legend { display: flex; gap: 2rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+    .legend-item { display: flex; align-items: center; gap: .5rem; font-family: var(--font-mono); font-size: .7rem; color: var(--text-dim); }
+    .legend-dot { width: 12px; height: 12px; border: 1px solid; }
+    .legend-dot.covered { background: rgba(0,240,255,0.15); border-color: var(--accent); }
+    .legend-dot.empty { background: var(--bg-card); border-color: var(--border); }
+  </style>
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <nav class="nav" id="mainNav">
+    <div class="nav-logo"><span class="nav-logo-bracket">[</span><span class="nav-logo-text">DARKFRAME</span><span class="nav-logo-bracket">]</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link"><span class="nav-num">00.</span> Accueil</a></li>
+      <li><a href="cv.html" class="nav-link"><span class="nav-num">01.</span> CV</a></li>
+      <li><a href="ap.html" class="nav-link"><span class="nav-num">02.</span> AP</a></li>
+      <li><a href="stage.html" class="nav-link"><span class="nav-num">03.</span> Stage</a></li>
+      <li><a href="competences.html" class="nav-link active"><span class="nav-num">04.</span> Compétences</a></li>
+      <li><a href="veille.html" class="nav-link"><span class="nav-num">05.</span> Veille</a></li>
+      <li><a href="contact.html" class="nav-link"><span class="nav-num">06.</span> Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-grid"></div>
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Accueil</a><span class="sep">/</span><span class="current">Compétences E4</span>
+      </div>
+      <span class="page-tag">> 04 — ÉPREUVE E4 — TABLEAU DE SYNTHÈSE</span>
+      <h1 class="page-title">Compétences <span class="accent">E4</span></h1>
+      <p class="page-subtitle">BTS SIO SISR — Session 2025 | Lycée La Martinière Duchère | Tableau de synthèse des compétences C1–C6 mobilisées au cours de ma formation.</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section-pad">
+      <div class="container">
+
+        <!-- INFO BLOC -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-bottom:4rem;">
+          <div style="padding:1.5rem;background:var(--bg-card);border:1px solid var(--border);text-align:center;">
+            <div style="font-family:var(--font-head);font-size:2.5rem;font-weight:900;color:var(--accent);">6</div>
+            <div style="font-family:var(--font-mono);font-size:.65rem;color:var(--text-dim);letter-spacing:.1em;">DOMAINES</div>
+          </div>
+          <div style="padding:1.5rem;background:var(--bg-card);border:1px solid var(--border);text-align:center;">
+            <div style="font-family:var(--font-head);font-size:2.5rem;font-weight:900;color:var(--accent2);">20+</div>
+            <div style="font-family:var(--font-mono);font-size:.65rem;color:var(--text-dim);letter-spacing:.1em;">SOUS-COMPÉTENCES</div>
+          </div>
+          <div style="padding:1.5rem;background:var(--bg-card);border:1px solid var(--border);text-align:center;">
+            <div style="font-family:var(--font-head);font-size:2.5rem;font-weight:900;color:var(--accent3);">8+</div>
+            <div style="font-family:var(--font-mono);font-size:.65rem;color:var(--text-dim);letter-spacing:.1em;">SITUATIONS PROFESSIONNELLES</div>
+          </div>
+        </div>
+
+        <!-- C1 -->
+        <div class="comp-domain">
+          <div class="comp-domain-header">
+            <div class="comp-domain-num">C1</div>
+            <div class="comp-domain-info">
+              <div class="comp-domain-code">DOMAINE 1</div>
+              <div class="comp-domain-title">Gérer le patrimoine informatique</div>
+            </div>
+          </div>
+          <div class="sub-comp-grid">
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C1.1</div>
+              <div class="sub-comp-text">Recenser et identifier les ressources numériques</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP OCS Inventory</span>
+                <span class="source-badge">AP GLPI</span>
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C1.2</div>
+              <div class="sub-comp-text">Exploiter des référentiels, normes et standards adoptés par le prestataire informatique</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP OCS Inventory</span>
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C1.3</div>
+              <div class="sub-comp-text">Mettre en place et vérifier les niveaux d'habilitation associés à un service</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP OCS Inventory</span>
+                <span class="source-badge">AP Samba</span>
+                <span class="source-badge">AP Active Directory</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C1.4</div>
+              <div class="sub-comp-text">Vérifier les conditions de la continuité d'un service informatique</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+                <span class="source-badge">AP Virtualisation</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C1.5</div>
+              <div class="sub-comp-text">Gérer des sauvegardes</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C1.6</div>
+              <div class="sub-comp-text">Vérifier le respect des règles d'utilisation des ressources numériques</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C2 -->
+        <div class="comp-domain">
+          <div class="comp-domain-header">
+            <div class="comp-domain-num">C2</div>
+            <div class="comp-domain-info">
+              <div class="comp-domain-code">DOMAINE 2</div>
+              <div class="comp-domain-title">Répondre aux incidents et aux demandes d'assistance et d'évolution</div>
+            </div>
+          </div>
+          <div class="sub-comp-grid">
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C2.1</div>
+              <div class="sub-comp-text">Collecter, suivre et orienter des demandes</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP GLPI</span>
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C2.2</div>
+              <div class="sub-comp-text">Traiter des demandes concernant les services réseau et système, applicatifs</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP GLPI</span>
+                <span class="source-badge">Stage RGF</span>
+                <span class="source-badge">AP Maintenance</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C2.3</div>
+              <div class="sub-comp-text">Traiter des demandes concernant les applications</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C3 -->
+        <div class="comp-domain">
+          <div class="comp-domain-header">
+            <div class="comp-domain-num">C3</div>
+            <div class="comp-domain-info">
+              <div class="comp-domain-code">DOMAINE 3</div>
+              <div class="comp-domain-title">Développer la présence en ligne de l'organisation</div>
+            </div>
+          </div>
+          <div class="sub-comp-grid">
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C3.1</div>
+              <div class="sub-comp-text">Participer à la valorisation de l'image de l'organisation sur les médias numériques en tenant compte du cadre juridique et des enjeux économiques</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP Portfolio Web</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C3.2</div>
+              <div class="sub-comp-text">Référencer les services en ligne de l'organisation et mesurer leur visibilité</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP Portfolio Web</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C3.3</div>
+              <div class="sub-comp-text">Participer à l'évolution d'un site Web exploitant les données de l'organisation</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP HTTP/WordPress</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C4 -->
+        <div class="comp-domain">
+          <div class="comp-domain-header">
+            <div class="comp-domain-num">C4</div>
+            <div class="comp-domain-info">
+              <div class="comp-domain-code">DOMAINE 4</div>
+              <div class="comp-domain-title">Travailler en mode projet</div>
+            </div>
+          </div>
+          <div class="sub-comp-grid">
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C4.1</div>
+              <div class="sub-comp-text">Analyser les objectifs et les modalités d'organisation d'un projet</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+                <span class="source-badge">AP OCS/GLPI</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C4.2</div>
+              <div class="sub-comp-text">Planifier les activités</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C4.3</div>
+              <div class="sub-comp-text">Évaluer les indicateurs de suivi d'un projet et analyser les écarts</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C5 -->
+        <div class="comp-domain">
+          <div class="comp-domain-header">
+            <div class="comp-domain-num">C5</div>
+            <div class="comp-domain-info">
+              <div class="comp-domain-code">DOMAINE 5</div>
+              <div class="comp-domain-title">Mettre à disposition des utilisateurs un service informatique</div>
+            </div>
+          </div>
+          <div class="sub-comp-grid">
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C5.1</div>
+              <div class="sub-comp-text">Réaliser les tests d'intégration et d'acceptation d'un service</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP HTTP/LAMP</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C5.2</div>
+              <div class="sub-comp-text">Déployer un service</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">AP HTTP/LAMP</span>
+                <span class="source-badge">AP Samba</span>
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C5.3</div>
+              <div class="sub-comp-text">Accompagner les utilisateurs dans la mise en place d'un service</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C6 -->
+        <div class="comp-domain" style="border-bottom:none;">
+          <div class="comp-domain-header">
+            <div class="comp-domain-num">C6</div>
+            <div class="comp-domain-info">
+              <div class="comp-domain-code">DOMAINE 6</div>
+              <div class="comp-domain-title">Organiser son développement professionnel</div>
+            </div>
+          </div>
+          <div class="sub-comp-grid">
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C6.1</div>
+              <div class="sub-comp-text">Mettre en place son environnement d'apprentissage personnel</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Portfolio DARKFRAME</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C6.2</div>
+              <div class="sub-comp-text">Mettre en œuvre des outils et stratégies de veille informationnelle</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Veille Technologique</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C6.3</div>
+              <div class="sub-comp-text">Gérer son identité professionnelle</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Portfolio Web</span>
+                <span class="source-badge">LinkedIn</span>
+              </div>
+            </div>
+            <div class="sub-comp-card covered">
+              <div class="sub-comp-code">C6.4</div>
+              <div class="sub-comp-text">Développer son projet professionnel</div>
+              <div class="sub-comp-sources">
+                <span class="source-badge">Stage RGF</span>
+                <span class="source-badge">Veille</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TABLEAU SYNTHÈSE -->
+        <div style="margin-top:5rem;">
+          <div class="section-header">
+            <span class="section-tag">// TABLEAU DE SYNTHÈSE GLOBAL</span>
+            <h2 class="section-title">Vue d'ensemble <span class="accent">E4</span></h2>
+          </div>
+
+          <div class="legend">
+            <div class="legend-item"><div class="legend-dot covered"></div> Compétence couverte</div>
+            <div class="legend-item"><div class="legend-dot empty"></div> Non applicable / non couvert</div>
+          </div>
+
+          <div class="synth-table-wrap">
+            <table class="comp-table">
+              <thead>
+                <tr>
+                  <th>Réalisation Professionnelle</th>
+                  <th>Période</th>
+                  <th>C1 — Patrimoine</th>
+                  <th>C2 — Incidents</th>
+                  <th>C3 — Présence web</th>
+                  <th>C4 — Projet</th>
+                  <th>C5 — Service</th>
+                  <th>C6 — Dev. pro.</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>AP — OCS Inventory</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2024-2025</td>
+                  <td><span class="comp-check">✓</span> C1.1, C1.2, C1.3</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>AP — GLPI Ticketing</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2024-2025</td>
+                  <td><span class="comp-check">✓</span> C1.1</td>
+                  <td><span class="comp-check">✓</span> C2.1, C2.2</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>AP — Serveur Samba</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2024-2025</td>
+                  <td><span class="comp-check">✓</span> C1.3</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C5.2</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>AP — Active Directory</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2024-2025</td>
+                  <td><span class="comp-check">✓</span> C1.2, C1.3</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C5.2</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>AP — Serveur HTTP/LAMP/WordPress</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2023-2024</td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C3.3</td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C5.1, C5.2, C5.3</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>AP — Portfolio Web</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2023-2024</td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C3.1, C3.2</td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C6.3</td>
+                </tr>
+                <tr>
+                  <td>AP — Maintenance PC</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2023-2024</td>
+                  <td><span class="comp-check">✓</span> C1.1</td>
+                  <td><span class="comp-check">✓</span> C2.2</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Stage — RGF Staffing IT France</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2024-2025</td>
+                  <td><span class="comp-check">✓</span> C1.1–C1.6</td>
+                  <td><span class="comp-check">✓</span> C2.1–C2.3</td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C4.1–C4.3</td>
+                  <td><span class="comp-check">✓</span> C5.2, C5.3</td>
+                  <td><span class="comp-check">✓</span> C6.4</td>
+                </tr>
+                <tr>
+                  <td>Veille Technologique</td>
+                  <td style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);">2023-2025</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="comp-check">✓</span> C6.1, C6.2, C6.4</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">[DARKFRAME]</span>
+        <p>Portfolio BTS SIO SISR — El Qannoussi Ayoub</p>
+        <p>Lycée La Martinière Duchère, Lyon — Session 2025</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:elqannoussiayoub.contact@gmail.com">elqannoussiayoub.contact@gmail.com</a>
+        <a href="tel:0768696667">07 68 69 66 67</a>
+      </div>
+      <div class="footer-copy">© 2025 El Qannoussi Ayoub — Tous droits réservés</div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

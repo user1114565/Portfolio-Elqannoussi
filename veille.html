@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille — DARKFRAME // El Qannoussi Ayoub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .veille-hero {
+      padding: 3rem 0;
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px;
+      margin-bottom: 4rem;
+    }
+    .veille-stat {
+      padding: 2rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+    .veille-stat-num {
+      font-family: var(--font-head); font-size: 2.5rem; font-weight: 900;
+      line-height: 1; margin-bottom: .5rem;
+    }
+    .veille-stat-label {
+      font-family: var(--font-mono); font-size: .65rem;
+      color: var(--text-dim); letter-spacing: .1em;
+    }
+    .veille-main-grid {
+      display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;
+    }
+    .featured-article {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hi);
+      overflow: hidden;
+      transition: all .3s;
+    }
+    .featured-article:hover {
+      box-shadow: var(--glow);
+    }
+    .featured-header {
+      padding: 2rem 2rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(135deg, var(--bg-card), #0a1530);
+    }
+    .featured-badge {
+      font-family: var(--font-mono); font-size: .6rem;
+      color: var(--accent3); background: rgba(255,45,107,0.1);
+      border: 1px solid rgba(255,45,107,0.3);
+      padding: .2rem .6rem; display: inline-block;
+      letter-spacing: .1em; margin-bottom: 1rem;
+    }
+    .featured-title {
+      font-family: var(--font-head); font-size: 1.3rem;
+      font-weight: 700; color: #fff; line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+    .featured-meta {
+      display: flex; gap: 1rem;
+      font-family: var(--font-mono); font-size: .65rem; color: var(--text-dim);
+    }
+    .featured-body { padding: 2rem; font-size: .92rem; color: var(--text-dim); line-height: 1.8; }
+    .featured-body p { margin-bottom: 1rem; }
+    .featured-body h4 {
+      font-family: var(--font-mono); font-size: .7rem; color: var(--accent);
+      letter-spacing: .1em; margin-bottom: .5rem; margin-top: 1.5rem;
+    }
+    .featured-footer {
+      padding: 1rem 2rem; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .sources-sidebar { display: flex; flex-direction: column; gap: 1rem; }
+    .source-item {
+      padding: 1.2rem;
+      background: var(--bg-card); border: 1px solid var(--border);
+      transition: all .3s;
+    }
+    .source-item:hover { border-color: var(--border-hi); }
+    .source-type {
+      font-family: var(--font-mono); font-size: .6rem;
+      color: var(--accent); letter-spacing: .1em; margin-bottom: .5rem;
+    }
+    .source-name { font-weight: 600; color: #fff; font-size: .9rem; }
+    .source-url { font-family: var(--font-mono); font-size: .65rem; color: var(--text-dim); }
+  </style>
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <nav class="nav" id="mainNav">
+    <div class="nav-logo"><span class="nav-logo-bracket">[</span><span class="nav-logo-text">DARKFRAME</span><span class="nav-logo-bracket">]</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link"><span class="nav-num">00.</span> Accueil</a></li>
+      <li><a href="cv.html" class="nav-link"><span class="nav-num">01.</span> CV</a></li>
+      <li><a href="ap.html" class="nav-link"><span class="nav-num">02.</span> AP</a></li>
+      <li><a href="stage.html" class="nav-link"><span class="nav-num">03.</span> Stage</a></li>
+      <li><a href="competences.html" class="nav-link"><span class="nav-num">04.</span> Compétences</a></li>
+      <li><a href="veille.html" class="nav-link active"><span class="nav-num">05.</span> Veille</a></li>
+      <li><a href="contact.html" class="nav-link"><span class="nav-num">06.</span> Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-grid"></div>
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Accueil</a><span class="sep">/</span><span class="current">Veille Technologique</span>
+      </div>
+      <span class="page-tag">> 05 — VEILLE INFORMATIONNELLE</span>
+      <h1 class="page-title">Veille <span class="accent">Technologique</span></h1>
+      <p class="page-subtitle">Suivi de l'actualité informatique, cybersécurité, réseaux et évolutions technologiques. Compétence C6.2 du référentiel BTS SIO.</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section-pad">
+      <div class="container">
+
+        <div class="veille-hero">
+          <div class="veille-stat">
+            <div class="veille-stat-num" style="color:var(--accent);">4</div>
+            <div class="veille-stat-label">THÈMES SUIVIS</div>
+          </div>
+          <div class="veille-stat">
+            <div class="veille-stat-num" style="color:var(--accent2);">10+</div>
+            <div class="veille-stat-label">SOURCES CONSULTÉES</div>
+          </div>
+          <div class="veille-stat">
+            <div class="veille-stat-num" style="color:var(--accent3);">C6.2</div>
+            <div class="veille-stat-label">COMPÉTENCE COUVERTE</div>
+          </div>
+        </div>
+
+        <div class="veille-main-grid">
+          <div>
+            <!-- ARTICLE VEDETTE 1 -->
+            <div class="featured-article" style="margin-bottom:2px;">
+              <div class="featured-header">
+                <div class="featured-badge">// CYBERSÉCURITÉ — ARTICLE PRINCIPAL</div>
+                <div class="featured-title">Ransomwares et cyberattaques : l'évolution des menaces en entreprise</div>
+                <div class="featured-meta">
+                  <span>2024-2025</span>
+                  <span>Cybersécurité</span>
+                  <span>SISR</span>
+                </div>
+              </div>
+              <div class="featured-body">
+                <p>
+                  Les ransomwares (rançongiciels) représentent aujourd'hui l'une des menaces les plus critiques pour les entreprises de toutes tailles. Ces logiciels malveillants chiffrent les données de la victime et exigent une rançon pour leur déchiffrement.
+                </p>
+                <h4>COMMENT ÇA FONCTIONNE ?</h4>
+                <p>
+                  Un ransomware s'infiltre généralement via un e-mail de phishing, un téléchargement malveillant ou une faille de sécurité non corrigée. Une fois installé, il chiffre les fichiers avec un algorithme asymétrique (RSA, AES) rendant les données inaccessibles. L'attaquant demande ensuite une rançon, souvent en cryptomonnaie.
+                </p>
+                <h4>MESURES DE PROTECTION</h4>
+                <p>
+                  Les bonnes pratiques incluent : mise à jour régulière des systèmes, sauvegardes hors ligne (règle 3-2-1), formation des utilisateurs, segmentation réseau, solutions EDR (Endpoint Detection and Response), et plan de réponse aux incidents. En milieu professionnel, l'ANSSI publie des recommandations détaillées sur la prévention et la réponse aux incidents.
+                </p>
+                <h4>LIEN AVEC MA FORMATION</h4>
+                <p>
+                  Cette thématique est directement liée aux compétences C1.4 (continuité de service), C1.5 (sauvegardes) et C1.6 (respect des règles). Lors de mon stage chez RGF Staffing, j'ai pu observer les procédures de sauvegarde mises en place pour protéger les données de l'entreprise.
+                </p>
+                <div class="ap-tags">
+                  <span class="tag red">Ransomware</span>
+                  <span class="tag">Sécurité</span>
+                  <span class="tag">ANSSI</span>
+                  <span class="tag cyan">C1.4</span>
+                  <span class="tag cyan">C1.5</span>
+                </div>
+              </div>
+              <div class="featured-footer">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--text-dim);">Sources : ANSSI, LeMagIT, IT-Connect</span>
+              </div>
+            </div>
+
+            <!-- ARTICLE 2 -->
+            <div class="featured-article" style="margin-bottom:2px;">
+              <div class="featured-header">
+                <div class="featured-badge">// RÉSEAU & INFRASTRUCTURE</div>
+                <div class="featured-title">SD-WAN : la révolution des réseaux d'entreprise</div>
+                <div class="featured-meta">
+                  <span>2024-2025</span>
+                  <span>Réseaux</span>
+                  <span>Infrastructure</span>
+                </div>
+              </div>
+              <div class="featured-body">
+                <p>
+                  Le SD-WAN (Software-Defined Wide Area Network) est une technologie réseau qui sépare le plan de contrôle du plan de données, permettant une gestion centralisée et intelligente des connexions WAN d'une entreprise.
+                </p>
+                <h4>AVANTAGES DU SD-WAN</h4>
+                <p>
+                  Le SD-WAN permet d'optimiser l'utilisation de plusieurs connexions internet (MPLS, fibre, 4G/5G), d'améliorer les performances des applications cloud, de réduire les coûts réseau et de simplifier l'administration. Les entreprises multi-sites y trouvent un intérêt majeur pour interconnecter leurs agences de manière sécurisée et flexible.
+                </p>
+                <h4>LIEN AVEC MA FORMATION</h4>
+                <p>
+                  La notion de réseau étendu et de gestion centralisée est au cœur de la spécialité SISR. Les concepts abordés (routage, QoS, VPN, supervision) sont directement issus du programme de ma formation.
+                </p>
+                <div class="ap-tags">
+                  <span class="tag">SD-WAN</span>
+                  <span class="tag">Réseau</span>
+                  <span class="tag">WAN</span>
+                  <span class="tag">Cloud</span>
+                </div>
+              </div>
+              <div class="featured-footer">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--text-dim);">Sources : Cisco, IT-Connect, LeMagIT</span>
+              </div>
+            </div>
+
+            <!-- ARTICLE 3 -->
+            <div class="featured-article">
+              <div class="featured-header">
+                <div class="featured-badge">// CLOUD & VIRTUALISATION</div>
+                <div class="featured-title">L'essor du cloud hybride et des conteneurs Docker/Kubernetes</div>
+                <div class="featured-meta">
+                  <span>2024-2025</span>
+                  <span>Cloud</span>
+                  <span>Virtualisation</span>
+                </div>
+              </div>
+              <div class="featured-body">
+                <p>
+                  Le cloud hybride, combinant infrastructure on-premise et services cloud publics (Azure, AWS, GCP), est devenu la norme pour de nombreuses entreprises cherchant flexibilité et maîtrise de leurs données.
+                </p>
+                <h4>DOCKER ET KUBERNETES</h4>
+                <p>
+                  Docker permet de conteneuriser les applications pour les rendre portables et reproductibles. Kubernetes orchestres ces conteneurs à grande échelle. Cette approche DevOps transforme la façon de déployer et maintenir les services informatiques, une compétence de plus en plus recherchée dans les entreprises.
+                </p>
+                <div class="ap-tags">
+                  <span class="tag">Docker</span>
+                  <span class="tag">Kubernetes</span>
+                  <span class="tag">Cloud hybride</span>
+                  <span class="tag cyan">C5.2</span>
+                </div>
+              </div>
+              <div class="featured-footer">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--text-dim);">Sources : Docker.com, CNCF, Redhat</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SIDEBAR SOURCES -->
+          <aside>
+            <div class="section-tag" style="margin-bottom:1rem;">// SOURCES DE VEILLE</div>
+            <div class="sources-sidebar">
+              <div class="source-item">
+                <div class="source-type">SÉCURITÉ OFFICIELLE</div>
+                <div class="source-name">ANSSI</div>
+                <div class="source-url">ssi.gouv.fr</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">PRESSE IT FRANÇAISE</div>
+                <div class="source-name">LeMagIT</div>
+                <div class="source-url">lemagit.fr</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">TUTORIELS & GUIDES</div>
+                <div class="source-name">IT-Connect</div>
+                <div class="source-url">it-connect.fr</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">ACTUALITÉS TECH</div>
+                <div class="source-name">01net</div>
+                <div class="source-url">01net.com</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">RÉSEAUX PROFESSIONNEL</div>
+                <div class="source-name">Cisco Blog</div>
+                <div class="source-url">blogs.cisco.com</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">CLOUD & DEVOPS</div>
+                <div class="source-name">Red Hat Blog</div>
+                <div class="source-url">redhat.com/fr/blog</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">AGRÉGATEUR RSS</div>
+                <div class="source-name">Feedly</div>
+                <div class="source-url">feedly.com</div>
+              </div>
+              <div class="source-item">
+                <div class="source-type">RÉSEAU PROFESSIONNEL</div>
+                <div class="source-name">LinkedIn</div>
+                <div class="source-url">linkedin.com</div>
+              </div>
+            </div>
+
+            <div style="margin-top:2rem;padding:1.5rem;background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent2);">
+              <div style="font-family:var(--font-mono);font-size:.65rem;color:var(--accent2);letter-spacing:.1em;margin-bottom:.8rem;">// COMPÉTENCE VISÉE</div>
+              <div style="font-size:.85rem;color:var(--text-dim);line-height:1.7;">
+                Cette veille technologique couvre la sous-compétence <strong style="color:var(--accent);">C6.2</strong> — Mettre en œuvre des outils et stratégies de veille informationnelle, ainsi que <strong style="color:var(--accent);">C6.4</strong> — Développer son projet professionnel.
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- THÈMES SUPPLÉMENTAIRES -->
+        <div style="margin-top:4rem;">
+          <div class="section-tag" style="margin-bottom:1.5rem;">// AUTRES THÈMES SUIVIS</div>
+          <div class="veille-grid">
+            <div class="veille-card">
+              <div class="veille-card-header">
+                <div class="veille-card-cat">SYSTÈMES</div>
+                <div class="veille-card-title">Windows 11 & Déploiement en Entreprise</div>
+              </div>
+              <div class="veille-card-body">Migration Windows 10 → 11, outils de déploiement (MDT, SCCM/Intune), compatibilité matérielle, TPM 2.0, stratégies de migration en parc d'entreprise.</div>
+              <div class="veille-source">Source: Microsoft Learn, IT-Connect</div>
+            </div>
+            <div class="veille-card">
+              <div class="veille-card-header">
+                <div class="veille-card-cat">SÉCURITÉ</div>
+                <div class="veille-card-title">Zero Trust : un nouveau modèle de sécurité réseau</div>
+              </div>
+              <div class="veille-card-body">Principe "ne jamais faire confiance, toujours vérifier". Implémentation dans les environnements hybrides, authentification multifacteur (MFA), microsegmentation réseau.</div>
+              <div class="veille-source">Source: ANSSI, Microsoft, Cloudflare</div>
+            </div>
+            <div class="veille-card">
+              <div class="veille-card-header">
+                <div class="veille-card-cat">RÉSEAUX</div>
+                <div class="veille-card-title">Wi-Fi 6 / 6E et évolutions sans fil en entreprise</div>
+              </div>
+              <div class="veille-card-body">Wi-Fi 6 (802.11ax) : amélioration des performances en environnement dense, OFDMA, TWT pour l'IoT. Déploiement en entreprise et dans les établissements scolaires.</div>
+              <div class="veille-source">Source: Cisco, Netgear, IT-Connect</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">[DARKFRAME]</span>
+        <p>Portfolio BTS SIO SISR — El Qannoussi Ayoub</p>
+        <p>Lycée La Martinière Duchère, Lyon — Session 2025</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:elqannoussiayoub.contact@gmail.com">elqannoussiayoub.contact@gmail.com</a>
+        <a href="tel:0768696667">07 68 69 66 67</a>
+      </div>
+      <div class="footer-copy">© 2025 El Qannoussi Ayoub — Tous droits réservés</div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
